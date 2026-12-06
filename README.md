@@ -42,7 +42,7 @@ La página principal del proyecto se encuentra en:
 
 
 
-La URL de GitHub Pages se agregará cuando se realice la publicación final.
+URL de GitHub: https://260110327-zulu.github.io/proyecto-1b/
 
 
 
