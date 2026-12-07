@@ -60,7 +60,7 @@
 
 | T15 | docs/portada-repo | Completar README principal del proyecto | Karla | 260110523-sketch | Selim | Integrada | https://github.com/260110327-zulu/proyecto-1b/pull/15 |
 
-| T16 | revision/final | Revisar la entrega completa y documentar la revisión final | Selim | 260110327-zulu | Karla | En proceso | Pendiente |
+| T16 | revision/final | Revisar la entrega completa y documentar la revisión final | Selim | 260110327-zulu | Karla | Integrada |https://github.com/260110327-zulu/proyecto-1b/pull/16
 
 
 
