@@ -38,11 +38,9 @@ La página principal del proyecto se encuentra en:
 
 
 
-\[index.html](index.html)
+\- \[index.html](index.html)
 
-
-
-URL de GitHub: https://260110327-zulu.github.io/proyecto-1b/
+\- \[Página publicada en GitHub Pages](https://260110327-zulu.github.io/proyecto-1b/)
 
 
 
@@ -100,7 +98,7 @@ La asignación de tareas, responsables, revisores, estados y Pull Requests se re
 
 
 
-\[TAREAS.md](TAREAS.md)
+\- \[TAREAS.md](TAREAS.md)
 
 
 
@@ -112,7 +110,7 @@ La guía utilizada para organizar el repositorio se encuentra en:
 
 
 
-\[docs/guia-actividad.docx](docs/guia-actividad.docx)
+\- \[docs/guia-actividad.docx](docs/guia-actividad.docx)
 
 
 
@@ -120,21 +118,25 @@ La guía utilizada para organizar el repositorio se encuentra en:
 
 
 
-\- index.html - Página web del proyecto.
+| Ruta | Contenido |
 
-\- css/ - Estilos de la página.
+|---|---|
 
-\- img/integrantes/ - Fotografías de los integrantes.
+| `index.html` | Página web principal del proyecto |
 
-\- problemas/problema-1/ - Código, documentación y pruebas del problema 1.
+| `css/` | Estilos de la página |
 
-\- problemas/problema-2/ - Código, documentación y pruebas del problema 2.
+| `img/integrantes/` | Fotografías de los integrantes |
 
-\- presentacion/ - Presentación final.
+| `problemas/problema-1/` | Código, documentación y pruebas del problema 1 |
 
-\- docs/ - Documentación adicional.
+| `problemas/problema-2/` | Código, documentación y pruebas del problema 2 |
 
-\- TAREAS.md - Registro de tareas y evidencias.
+| `presentacion/` | Presentación final |
+
+| `docs/` | Documentación adicional |
+
+| `TAREAS.md` | Registro de tareas y evidencias |
 
 
 
@@ -154,9 +156,27 @@ Los resultados esperados fueron calculados previamente y posteriormente comparad
 
 
 
-El proyecto incluye las soluciones Java, documentación, casos de prueba, página web y presentación final.
+El proyecto incluye:
 
 
 
-Quedan pendientes las actividades correspondientes a la publicación y revisión final del proyecto.
+\- Soluciones Java de los dos problemas.
+
+\- Documentación de ambos problemas.
+
+\- 20 casos de prueba manuales.
+
+\- Página web del proyecto.
+
+\- Presentación final.
+
+\- Registro de tareas y Pull Requests.
+
+\- Publicación de la página mediante GitHub Pages.
+
+\- Revisión final del proyecto.
+
+
+
+Las tareas T01 a T16 se encuentran integradas en la rama principal.
 
